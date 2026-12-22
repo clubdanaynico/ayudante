@@ -21,7 +21,7 @@ const casos = [
     "Si confunde el eje con la rueda, trazad los dos círculos con el dedo.",
     "¿Qué parte debe encajar en la barra y cuál toca el suelo?",
     "Rayo y Sol encajan en el eje. ¿Qué pasaría si una rueda fuera más alta que las otras?",
-    "Rayo tiene el agujero de 2 cm y el diámetro de 30 cm. Sirve decir «Con Sol se torcería el carro» mientras señala los 35 cm."
+    "Rayo tiene el agujero de 2 cm y el diámetro de 30 cm. Sirve decir «Con Sol se torcería el carro» mientras señala los 35 cm. Comprueba que pueda explicar tanto el ajuste del eje como la altura del carro."
   ],
   [
     "El cartel al revés",
@@ -45,7 +45,7 @@ const casos = [
     "Si piensa en la mesa, jugad a subir desde la mesa hasta la tostada. ¿Qué hay en medio?",
     "¿Qué tendrá que hacer Dana con las lentejas antes de imitar las olas?",
     "El mantel se dobla, pero está pegado. Busca en el texto la palabra que lo descarta.",
-    "El papel de envolver está suelto, cruje y se puede doblar. Puede representar cómo lo dobla, mete las lentejas y lo mueve."
+    "El papel de envolver está suelto, cruje y se puede doblar. Puede representar cómo lo dobla, mete las lentejas y lo mueve. Si dice «envoltorio», acepta la idea y pídele que señale el nombre impreso para sacar la inicial."
   ],
   [
     "La carrera más lenta",
@@ -58,7 +58,7 @@ const casos = [
   [
     "El pez de los domingos",
     "Combinar requisitos",
-    "La rapidez puede distraer de la segunda condición. Lee la nota del taller antes de mirar los minutos.",
+    "La rapidez puede distraer de la segunda condición. Lee la nota del taller antes de mirar los minutos. Pídele que encuentre en la tabla de la página 38 cómo queda cada pegamento al secarse.",
     "¿Qué se tiene que seguir viendo cuando el pegamento se seque?",
     "Si empiezan a las once y media, ¿cuánto tiempo queda? De los transparentes, ¿cuál llega a tiempo?",
     "Alga se seca a las 11:50 y queda transparente. Nube es más rápido pero tapa las escamas. Cristal tardaría hasta las 12:30."
@@ -101,12 +101,12 @@ const casos = [
     "Usad una mano como si fuera el gato de cartón. Dejad fijos el lugar de la luz y el de la sábana.",
     "¿Qué movieron en las tres pruebas? ¿Qué dejaron quieto?",
     "Señala la sombra más grande y después la posición del gato que la produjo.",
-    "La sombra aumenta al acercar el recorte a la lámpara. Puede demostrar la dirección con la mano y explicar por qué el cartón era más fácil de mover que Karma."
+    "La sombra aumenta al acercar el recorte a la lámpara. Puede demostrar la dirección con la mano y explicar por qué el cartón era más fácil de mover que Karma. Si dice «foco», el razonamiento es válido. Para el código, buscad juntos la etiqueta «Lámpara»."
   ],
   [
     "El banco que se quejaba",
     "Cambiar de perspectiva",
-    "Deja que elija el recorrido de Dana o el de Nico. Seguid cada recorrido con un dedo desde extremos opuestos. ¿Dónde suena el crujido?",
+    "Deja que elija el recorrido de Dana o el de Nico. Seguid cada recorrido con un dedo desde extremos opuestos. ¿Dónde suena el crujido? Las flechas muestran el sentido de cada recorrido. Las tres casillas recogen el orden en que Nico se sentó.",
     "¿Quién empieza por Luna? ¿Quién empieza por Sol?",
     "Con Dana, retrocede un paso desde Sol. Con Nico, avanza uno desde Sol. ¿Dónde quedan los dedos?",
     "Los dos señalan Ola. «Antes» y «después» cambian porque van en sentidos opuestos. Una demostración con los dedos también explica por qué ambos tienen razón."
@@ -125,7 +125,7 @@ const casos = [
     "Recread la llegada de la directora. Pregunta «¿Quieres contar todos los sonidos o entrar al final como doña Matilde?». Después, cambiad de papel.",
     "¿En qué momento entró doña Matilde? ¿Qué dos ruidos alcanzó a oír?",
     "¿El relojero quería todos los golpes? Busca la pista que contiene solo lo que pidió.",
-    "Río conserva las doce campanadas. El tintineo y el portazo explican los catorce sonidos. Estar al lado de la taza no demuestra que Karma la tocara."
+    "Río conserva las doce campanadas. El tintineo y el portazo explican los catorce sonidos. Estar al lado de la taza no demuestra que Karma la tocara. Matilde entró después de las campanadas porque solo alcanzó a oír los dos últimos ruidos."
   ],
   [
     "Una voz en el pasillo",
@@ -141,12 +141,12 @@ const casos = [
     "Separad el tiempo de la voz del de la música. Si calcular le cuesta, haz tú la resta y deja que compare los anuncios.",
     "¿Qué dos datos necesita un vecino para ir al ensayo?",
     "Quedan 16 segundos para hablar. De las grabaciones que caben, ¿cuál dice también el lugar?",
-    "Duna dura 15 segundos e indica las cinco y la plaza. Faro omite el lugar y Cabo dura demasiado. Es el anuncio del ensayo."
+    "Duna dura 15 segundos e indica las cinco y el patio del teatro. Faro omite el lugar y Cabo dura demasiado. Es el anuncio del ensayo."
   ],
   [
     "El mensaje de la nevera",
     "Recuperar información",
-    "Leed la nota primero doblada y luego entera. Marcad con la voz la pausa después de «pera».",
+    "Leed la nota primero doblada y luego entera. Marcad con la voz la pausa después de «pera». ¿Qué le hace cambiar de idea a Dana cuando Nico señala el registro?",
     "¿Qué cambia cuando aparece la línea del medio? ¿Qué dato comparten las cuatro compañeras?",
     "Busca a quienes llegaron en bici. Entre ellas, descarta a quien presenta noticias y a quien hace fotos.",
     "Iris cumple las condiciones. Puede explicar que la bolsa azul por sí sola no distingue a nadie y señalar en el registro qué nombres descarta."
@@ -162,7 +162,7 @@ const casos = [
   [
     "La radio de la abuela",
     "Orientarse en una serie",
-    "Si se detiene en la primera canción, releed por qué la música puede confundir a Nico.",
+    "Si se detiene en la primera canción, releed por qué la música puede confundir a Nico. ¿Por qué oír el gol le ayuda a corregir el rumbo?",
     "¿Cuántas emisoras ponen música? ¿Qué grito oye Nico cuando se pasa?",
     "Recorre el dial de Sal a Muelle. Al llegar a los deportes, vuelve una emisora.",
     "Puerto está justo antes de los deportes. Puede señalar el recorrido y explicar por qué escuchar música no bastaba."
@@ -178,7 +178,7 @@ const casos = [
   [
     "La huella de cinco dedos",
     "Valorar una prueba",
-    "Distinguid lo que vio Julia de lo que alguien gritó desde el balcón.",
+    "Distinguid lo que vio Julia de lo que alguien gritó desde el balcón. ¿Qué otra explicación propone Nico para el olor?",
     "¿De dónde viene el olor a menta? ¿Qué vio Julia aunque no viera la cara?",
     "Busca quiénes llevaban guantes de lana. ¿Cuál de esas personas usó el color de la marca?",
     "El guante es de Aroa por la lana y la pintura verde. La huella no permite saber si fue un accidente o si lo hizo a propósito."
@@ -189,7 +189,7 @@ const casos = [
     "Si elige Zarza, pídele que te enseñe qué parte de la adivinanza sí cumple. Después buscad la otra.",
     "Karma tapa la mano. ¿Dónde se puede volver a leer la adivinanza?",
     "Di «nariz» y «oreja». Señala el final de la primera palabra y el principio de la segunda. Comprueba los dos extremos de Zarza.",
-    "Zarza empieza por Z pero termina en A. Zorro empieza por Z y termina en O. Puede imitar los pasos alternando las dos mitades de coco."
+    "Zarza empieza por Z pero termina en A. Zorro empieza por Z y termina en O. Puede imitar los pasos alternando las dos mitades de coco. Las dos cajas dan la misma inicial. Pide que explique por qué la última letra decide entre ellas."
   ],
   [
     "El mapa de los olores",
