@@ -10,7 +10,7 @@ const casos = [
   [
     "La carta sin firma",
     "Ordenar en el tiempo",
-    "El sombrero de Bruno llama la atención. Invítale a contrastar su idea con la carta.",
+    "Si el sombrero de Bruno parece una buena pista, pregunta «¿Qué dice la carta que nos ayude a comprobarlo?».",
     "¿Qué hizo ayer quien escribe y para qué volvió hoy?",
     "Busca la hora en que paró de llover. ¿Qué entradas quedan entre ese momento y el mediodía?",
     "Alma entró a las 11:30. Puede señalar la hora y explicar que Bruno entró cuando aún llovía e Inés llegó después de las doce."
@@ -34,7 +34,7 @@ const casos = [
   [
     "Un trueno de bolsillo",
     "Entender una condición",
-    "Probad a hacer de actores. Una persona suspira y la otra da palmadas.",
+    "Jugad a hacer los sonidos de la obra. Pregunta «¿Qué prefieres hacer, el trueno o el suspiro del ratón?». Después, cambiad de papel.",
     "¿Qué sonido debe oír el público justo después del trueno?",
     "Prueba con tres golpes y luego con uno. ¿Cuándo queda sitio para el suspiro?",
     "Lince da un solo golpe breve. La explicación puede ser «con Tigre seguiría sonando el trueno cuando suspira el ratón»."
@@ -66,7 +66,7 @@ const casos = [
   [
     "La radio del cangrejo",
     "Revisar una primera impresión",
-    "Haz una pausa al acabar el primer renglón de la noticia. Después lee el segundo y escuchad cómo cambia la historia.",
+    "Lee el primer renglón y pregunta «¿Cómo te imaginas la escena?». Después, leed el segundo. ¿Qué ha cambiado?",
     "¿Qué te habías imaginado al oír «gigante»? ¿Qué tamaño tiene el quiosco?",
     "Busca Radio en la maqueta. Sube una casilla y avanza dos a la derecha, de una en una.",
     "El recorrido es Radio, Puente, Plaza y Yate. También interesa que explique por qué el cangrejo parece enorme junto a un quiosco de galleta."
@@ -90,7 +90,7 @@ const casos = [
   [
     "Una noticia con hipo",
     "Reconstruir una noticia",
-    "Si lee de arriba abajo, pídele que te haga de reportero y te cuente primero qué tuvo que pasar para que la cometa volara.",
+    "Si lee las tiras de arriba abajo, proponle contar la noticia en la radio. «Estamos en directo. ¿Qué pasó primero?».",
     "¿Se puede perder el hilo antes de lanzar la cometa?",
     "Busca «Después» y «Finalmente». Señala qué tira va antes de esas dos.",
     "Abajo, arriba y centro. La cometa se llama Estrella. Vale cualquier titular que recoja lo ocurrido. Para la forma de la cometa, seguid el relato de la página 54."
@@ -106,7 +106,7 @@ const casos = [
   [
     "El banco que se quejaba",
     "Cambiar de perspectiva",
-    "Recorre los asientos con dos dedos, uno desde cada extremo. Haz una pausa en Sol en cada recorrido.",
+    "Deja que elija el recorrido de Dana o el de Nico. Seguid cada recorrido con un dedo desde extremos opuestos. ¿Dónde suena el crujido?",
     "¿Quién empieza por Luna? ¿Quién empieza por Sol?",
     "Con Dana, retrocede un paso desde Sol. Con Nico, avanza uno desde Sol. ¿Dónde quedan los dedos?",
     "Los dos señalan Ola. «Antes» y «después» cambian porque van en sentidos opuestos. Una demostración con los dedos también explica por qué ambos tienen razón."
@@ -122,7 +122,7 @@ const casos = [
   [
     "La campana número trece",
     "Distinguir prueba y sospecha",
-    "Representad la llegada de la directora. Uno cuenta todos los sonidos y el otro escucha solo el final.",
+    "Recread la llegada de la directora. Pregunta «¿Quieres contar todos los sonidos o entrar al final como doña Matilde?». Después, cambiad de papel.",
     "¿En qué momento entró doña Matilde? ¿Qué dos ruidos alcanzó a oír?",
     "¿El relojero quería todos los golpes? Busca la pista que contiene solo lo que pidió.",
     "Río conserva las doce campanadas. El tintineo y el portazo explican los catorce sonidos. Estar al lado de la taza no demuestra que Karma la tocara."
@@ -130,7 +130,7 @@ const casos = [
   [
     "Una voz en el pasillo",
     "Reconocer un patrón",
-    "Imita al pasillo con una palabra inventada. Deja que el niño te corrija si repites de más.",
+    "Pídele que invente una palabra y haz tú de eco. Repítela dos veces a propósito. ¿Qué tendrías que cambiar para sonar como el pasillo?",
     "¿Qué pasa cuando Dana se queda callada?",
     "Di «¡Pepino!». ¿Cuántas veces debe contestar el pasillo y en qué momento?",
     "Aire repite una vez con un pequeño retraso. Bajar el volumen solo cambia lo fuerte que se oye la voz. Puede demostrar la diferencia jugando al eco."
@@ -154,7 +154,7 @@ const casos = [
   [
     "La entrevista al revés",
     "Relacionar preguntas y respuestas",
-    "Repartid los papeles de entrevistador y pulpo. Lee las respuestas con voz de pulpo y espera a que invente las preguntas.",
+    "Pregunta «¿Quieres hacer las preguntas o ponerle voz al pulpo?». Representad la entrevista y luego intercambiad los papeles.",
     "¿A qué pregunta podrías contestar «En una bota»?",
     "Ordena los temas según las respuestas del pulpo. ¿Qué tarjeta empieza por el lugar y acaba por el miedo?",
     "Ostra sigue el orden lugar, comida y miedo. Una pregunta inventada funciona si su respuesta encaja, aunque sea disparatada."
@@ -170,10 +170,10 @@ const casos = [
   [
     "Dos barcos y un estornudo",
     "Descartar un horario",
-    "Distinguid lo que se oyó del aviso y lo que tapó el estornudo. Una persona hace de locutora y otra de pasajera.",
+    "¿Qué parte del aviso se oyó y cuál tapó el estornudo? Deja que elija entre dar el aviso por la radio o escuchar desde el muelle. Después, cambiad de papel.",
     "A las nueve ya ha salido el primer barco. ¿En qué horario sería imposible?",
     "En el horario que queda, busca la segunda salida. ¿Qué dato del aviso cambia y cuál se mantiene?",
-    "Lira sale a las 9:30 y cambia al muelle dos. Vale un aviso con otras palabras si permite al pasajero saber cuándo y dónde embarcar."
+    "Lira sale a las 9:30 y cambia al muelle dos. El aviso puede decirse de muchas maneras. Lo importante es que se entienda a qué hora y dónde embarcar."
   ],
   [
     "La huella de cinco dedos",
@@ -194,7 +194,7 @@ const casos = [
   [
     "El mapa de los olores",
     "Seguir una ruta",
-    "Deja que dirija tu dedo. Si os perdéis, volved al último puesto seguro y leed solo el siguiente movimiento.",
+    "Ofrece tu dedo como ficha y deja que te indique por dónde ir. Si os perdéis, volved al último puesto que recordéis y releed el siguiente paso.",
     "¿Dónde empieza la ruta? ¿Hacia dónde queda el norte en el mapa de Dana?",
     "Tras subir y girar al este, baja una casilla. ¿En qué puesto estás? ¿Cuántos pasos hacia el sur pedía Julia?",
     "Centro, Pan, Jabón, Limón y Algas. El destino del recorrido es Algas. Su inicial completa la palabra de la semana, que indica el lugar de la función."
